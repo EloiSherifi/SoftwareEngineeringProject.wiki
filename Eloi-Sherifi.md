@@ -1,1 +1,9 @@
-.
+### Week 1
+    As this was our first week we got introduced to each other, although we already knew each member of the group. Naturally we discussed what the subject of our project would be. A lot of ideas came forth. In the end we decided that making a management system was the best idea. After brainstorming about which entity we would make the management system for, we decided it would be a good idea to do it about a hospital, seeing as we had members of our group with connections/parents that worked at hospitals. Another decision we took on this first week meeting was the technologies to be used for completing the assignment.
+# We decided to make a web application which would use : 
+    * HTML,CSS,JS as it's front end 
+    * PHP and mySQL for it's back end components.
+    After some more research on the type of system needed to operate a hospital we will decide next week on the roles that will be attributed to the different "actors" in our system.
+
+### Week 2
+This first week we got introduced to groups. we started the discussions about the technologies that we were most comfortable with so that we could give 100% of her abilities. We also started brainstorming what our project will be about. Different ideas were brought to the table, since it's one of us has different experiences, but as engineers we wanted to give a solution to an already existing problem. after many discussions we landed on creating a hospital management system that will help patients easily book appointments and doctors have their schedul laid out out for them. In the weeks ahead we will discuss about the roles in our system as well as what it will specifically do and until next week we are assigned to do some research of how existing Hospital management systems work.
