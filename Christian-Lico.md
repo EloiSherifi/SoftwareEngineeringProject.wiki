@@ -10,9 +10,15 @@ We debated the topic we would choose during the first week. Several suggestions 
 # Week 2
 This week we had a meeting where we discussed about the roles of the project and individual roles for each member of the team.
 Firstly we decided to have 4 main roles on the application.
+
 •	Users, these are hospital patients. They have a login / registration option when they enter the website. After logging in, you can check the profile where the data is stored, from personal information (address, phone number) to analysis results. Users can also book reservations for specific dates, requests that are forwarded to staff, and  after checking the doctor's schedule, they can make reservations at specific times.
+
 •	Staff,that serve as a bridge between patients and doctors. You book an appointment with your desired doctor and send the results back to the patient. Staff are also assigned to answer questions that may be  related to the patient's appointment or  technical issues.
+
 •	Doctors, which will have their profile and timetable that will be public for everyone to check whether they are busy or not. They will hold the power to book any appointment for themselves, upload the results for patient’s analysis.
+
 •	Administrator, that will be able to change anything within the system, for maintenance and updating.
 
 I was assigned on the front end along with Alexia Bega.
+
+# Week 3
