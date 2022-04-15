@@ -1,9 +1,20 @@
 ### Week 1
-    As this was our first week we got introduced to each other, although we already knew each member of the group. Naturally we discussed what the subject of our project would be. A lot of ideas came forth. In the end we decided that making a management system was the best idea. After brainstorming about which entity we would make the management system for, we decided it would be a good idea to do it about a hospital, seeing as we had members of our group with connections/parents that worked at hospitals. Another decision we took on this first week meeting was the technologies to be used for completing the assignment.
-# We decided to make a web application which would use : 
+As this was our first week we got introduced to each other, although we already knew each member of the group. Naturally we discussed what the subject of our project would be. A lot of ideas came forth. In the end we decided that making a management system was the best idea. After brainstorming about which entity we would make the management system for, we decided it would be a good idea to do it about a hospital, seeing as we had members of our group with connections/parents that worked at hospitals. Another decision we took on this first week meeting was the technologies to be used for completing the assignment.
+
+We decided to make a web application which would use : 
     * HTML,CSS,JS as it's front end 
-    * PHP and mySQL for it's back end components.
-    After some more research on the type of system needed to operate a hospital we will decide next week on the roles that will be attributed to the different "actors" in our system.
+    * PHP and mySQL for it's back end and database components.
+
+
+After some more research on the type of system needed to operate a hospital we will decide next week on the roles that will be attributed to the different "actors" in our system.
 
 ### Week 2
-This first week we got introduced to groups. we started the discussions about the technologies that we were most comfortable with so that we could give 100% of her abilities. We also started brainstorming what our project will be about. Different ideas were brought to the table, since it's one of us has different experiences, but as engineers we wanted to give a solution to an already existing problem. after many discussions we landed on creating a hospital management system that will help patients easily book appointments and doctors have their schedul laid out out for them. In the weeks ahead we will discuss about the roles in our system as well as what it will specifically do and until next week we are assigned to do some research of how existing Hospital management systems work.
+As stated the week before on our second meeting we decided on which roles will our program be based around. We also discussed the roles of the team.
+
+The roles on the application will be : 
+* The administrator - who will have obviously admin access to the system and will be able to add new members as well as change roles within the system, as well as maintain and update the system.
+* The staff - which will function as a middle man between doctors and patients as well as organizing the time table, booking appointments as well as notifying patients of analysis results and so on. 
+* Doctors - who will have their own profile with their specialization field as well as their own schedule where onlookers can view when the doctor is free to take appointments. They will also be able to update the medical record of patients as well as being able to book appointments themselves.
+* Users (patients) - who will have a profile that they can use on the site to ask for an appointment to be created. They will have a log-in/register option. On the profiles will be displayed (to the patient and to his/her doctor only) their test/analysis results, as well as data pertaining their medical record.
+
+As for the team roles I will be joining Gerhard Allamani for the back end and database side of the project.
