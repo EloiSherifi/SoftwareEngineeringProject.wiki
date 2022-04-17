@@ -9,7 +9,7 @@
 
 
 
-###WEEK 2
+### WEEK 2
 We had a meeting this week to discuss the project's roles as well as the particular roles of each team member.
 To begin, we settled on four primary roles for the application.
 • Users, who are the hospital's patients. When they first visit the website, they have the option to log in or register. They can examine their profile after logging in, which contains everything from personal information (address, phone number, ext) to the findings of their analysis. Users can also request an appointment for a specific time, which will be passed on to the staff, who will book it after checking the doctor's schedule.
