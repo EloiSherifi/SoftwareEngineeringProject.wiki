@@ -22,4 +22,4 @@ Firstly we decided to have 4 main roles on the application.
 I was assigned on the front end along with Alexia Bega.
 
 # Week 3
-This week, I began conducting some research to get an idea of what hospitals' websites look like, what they have on their pages, and what services they provide to their clients (users), and then I began sketching out how the website should appear.
+This week, I began conducting some research to get an idea of what hospitals' websites look like, what they have on their pages, and what services they provide to their clients (users), and then I began sketching out how the website should appear,our hospital logo and its name
