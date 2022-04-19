@@ -3,3 +3,7 @@
 
 * ### Week 2
 > This week we were required to do some research about the topic of our project. Since I knew people that worked in this field I decided to ask them, so we would have a clearer image of what we should do. After a conversation I had with a friend that works in the Memorial Hospital in Fier I found out that state hospitals do not have a management system and they only work with modules for the different sectors. I, also, managed to gather some information on how these modules work and got an idea for how our database should look like so it can be as accurate and as helpful for people that will use it as possible. 
+
+
+* ### Week 3
+> This week I did some research about the front-end of our website and some sketches for the relations of our database. With my teammate, Christian, we started looking at websites of different hospitals/clinics around the world and decided to get from them some parts we liked. Christian started with the sketches for the website while I was perfecting my database relationships by adding and dropping tables according to the different needs that we could image that our app would have.
