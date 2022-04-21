@@ -21,3 +21,9 @@ Firstly we decided to have 4 main roles on the application.
  * Administrator, that will be able to change anything within the system, for maintenance and updating.
 
 For the individual roles, I was assigned for the backend and the database along with Eloi Sherifi.
+
+
+
+###Week 3
+
+This week I started working with the diagrams along with Eloi Sherifi. My task was to create User cases and EDR diagram. I checked projects from the previous years to find check the format. Then I created the User case diagrams for Patients, Medical staff, Staff, Administrator and the EDR diagram. 
