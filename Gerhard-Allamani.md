@@ -9,7 +9,7 @@ The technologies that we decided to use are:
 
 Next week we are going to decide how many roles will the project contain, the roles and individual assignments for each member of our team.
 
-### Week 2
+###  Week 2
 
 This week we had a meeting where discussed about roles of the project and individual roles for each member of the team.
 
