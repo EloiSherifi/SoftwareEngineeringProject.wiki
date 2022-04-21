@@ -24,6 +24,6 @@ For the individual roles, I was assigned for the backend and the database along 
 
 
 
-###Week 3
+### Week 3
 
 This week I started working with the diagrams along with Eloi Sherifi. My task was to create User cases and EDR diagram. I checked projects from the previous years to find check the format. Then I created the User case diagrams for Patients, Medical staff, Staff, Administrator and the EDR diagram. 
