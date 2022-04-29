@@ -19,8 +19,8 @@ The roles on the application will be :
 
 As for the team roles I will be joining Gerhard Allamani for the back end and database side of the project.
 
-###Week 3
+### Week 3
 This week I started working with the diagrams along with Gerhard Allamani. We started work on creating User cases and EDR diagram. Then i continues work on the requirements documentation.
 
-###Week 4 
+### Week 4 
 This week I continued working on the EDR diagrams and the activity cases with Gerhard Allamani. We continued working on the database structure as well as the functional and non-functional requirements.
