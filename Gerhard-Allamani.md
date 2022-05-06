@@ -31,3 +31,7 @@ This week I started working with the diagrams along with Eloi Sherifi. My task w
 ### Week 4
 
 This week me and Eloi Sherifi continued working with activity diagrams, with project requirements (functional and non-functional) and looked through the slides for DFD to create it next weeek. With EDR we had some problems with EDRplus application because we could not reopen the files. 
+
+### Week 5 
+
+This week I worked on state diagrams for Patients, Staff and Medical Staff. I defined the do and exit for each state and used draw.io to create them. 
