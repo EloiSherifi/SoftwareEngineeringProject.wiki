@@ -35,3 +35,7 @@ This week me and Eloi Sherifi continued working with activity diagrams, with pro
 ### Week 5 
 
 This week I worked on state diagrams for Patients, Staff and Medical Staff. I defined the do and exit for each state and used draw.io to create them. 
+
+### Week 6 
+
+This week I worked with different diagram types. I created login and register sequence diagram, level 0 DFD and swimlane for appointment booking and class diagram. For those diagrams I used draw.io and EDrawMax
