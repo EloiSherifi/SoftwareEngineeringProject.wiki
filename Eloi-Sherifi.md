@@ -29,4 +29,4 @@ This week I continued working on the EDR diagrams and the activity cases with Ge
 This week I worked on state diagrams for users of the system. I also worked further on the requirements document. 
 
 ### Week 6 
-This week I continued working on the different diagrams required for the project. I started working on the swimlane diagrams and finished work on the requirments document. For the diagrams I continued using draw.io.
+This week I continued working on the different diagrams required for the project. I started working on the swimlane diagrams and finished work on the requirements document. For the diagrams I continued using draw.io.
