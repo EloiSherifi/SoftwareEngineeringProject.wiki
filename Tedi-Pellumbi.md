@@ -18,3 +18,6 @@ To begin, we settled on four primary roles for the application.
 • Administrator, who will have the ability to make changes to the system for maintenance and updates.
 
 I was assigned to test the database.
+
+### WEEK 3
+My teammates assigned me to test several cases of an ERD diagram this week. I reviewed the projects and formats they supplied me. After consulting with my team, I made some small changes to the ERD diagram.
