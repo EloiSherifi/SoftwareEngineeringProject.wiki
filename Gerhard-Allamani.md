@@ -39,3 +39,9 @@ This week I worked on state diagrams for Patients, Staff and Medical Staff. I de
 ### Week 6 
 
 This week I worked with different diagram types. I created login and register sequence diagram, level 0 DFD and swimlane for appointment booking and class diagram. For those diagrams I used draw.io and EDrawMax
+
+### Week 7
+This week I worked with DFD, swimlane and sequence. I created level 1 DFD, and created swimlanes and sequences that were not completed.
+
+### Week 8
+This week I finished level 2 DFD, completed the activity diagrams and started working with the backend of the project.
