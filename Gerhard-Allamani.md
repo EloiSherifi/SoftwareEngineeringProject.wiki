@@ -44,4 +44,10 @@ This week I worked with different diagram types. I created login and register se
 This week I worked with DFD, swimlane, state and sequence. I created level 1 DFD, and created swimlanes and sequences that were not completed.
 
 ### Week 8
-This week I finished level 2 DFD, completed the activity diagrams and started working with the backend of the project.
+This week I completed the activity diagrams and started working with the backend of the project.
+
+### Week 9
+This week I completed project management diagrams and continued working with the code.
+
+### Week 10
+This week I completed the deployment and component diagrams and finished the backend.
