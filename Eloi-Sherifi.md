@@ -30,3 +30,15 @@ This week I worked on state diagrams for users of the system. I also worked furt
 
 ### Week 6 
 This week I continued working on the different diagrams required for the project. I started working on the swimlane diagrams and finished work on the requirements document. For the diagrams I continued using draw.io.
+
+### Week 7
+This week I finished work on the DFD level 2 diagrams as well as creating some swimlane and use case diagrams
+
+### Week 8
+After completing some of the remaining diagrams, I in as well as Gerhard started working on the backend coding of the project.
+
+### Week 9
+This week I finished working on the Collaboration diagrams. In the mean time I continued working on the code.
+
+### Week 10
+Being the final week we gave some finishing touches to the project. I adjusted some  diagrams as well as finished work on the Documentation of the project. 
