@@ -6,4 +6,32 @@
 
 
 * ### Week 3
-> This week I did some research about the front-end of our website and some sketches for the relations of our database. With my teammate, Christian, we started looking at websites of different hospitals/clinics around the world and decided to get from them some parts we liked. Christian started with the sketches for the website while I was perfecting my database relationships by adding and dropping tables according to the different needs that we could image that our app would have.
+> This week I did some research about the front-end of our website and some sketches for the relations of our database. With my teammates, Christian and Tedi, we started looking at websites of different hospitals/clinics around the world and decided to get from them some parts we liked. Christian started with the sketches for the website while I was perfecting my database relationships by adding and dropping tables according to the different needs that we could image that our app would have.
+
+
+* ### Week 4
+> This week I mainly started to compose the different sketches. Some were for the backend as previously stated but the final product was actually constructed from my other collogues that were in charge of the back end development and the others were the perfection of our front end website and mobile application. 
+
+
+* ### Week 5
+> This week after a team meeting we, the group in charge of the front end development, were mostly focused on working on creating the DFD level 0,1 and 2 of our product.
+
+
+* ### Week 6
+> This week was the midterm week and we did not do much work to be significant for our work flow.
+
+
+* ### Week 7
+> This week our main task was to start writing script so that our project could start to assemble. We wrote mostly html and css script and I also got the chance to start working on the front end of the mobile app that I was planning to present. 
+
+
+* ### Week 8
+>This week we were mostly finished with the main welcoming pages, such as the login page (for both the mobile and web application), the doctor, patient and admin welcoming pages which in the mobile app I decided to make them as views and not activities so that they will not take as much space.
+
+
+* ### Week 9
+>This week we were mostly finished with the rest of our pages as well as connecting them with our backend and making the website functional. Unfortunately the mobile application could not be connected with a php back end. AS much as I tried too many bugs kept appearing and there was no time left to do a separate back end for the mobile app
+
+
+* ### Week 10
+> This final week all that was left to do was to put our final touches and take care of the reports we had to present
