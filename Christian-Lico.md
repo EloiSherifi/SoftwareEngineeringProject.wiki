@@ -23,3 +23,17 @@ I was assigned on the front end along with Alexia Bega.
 
 # Week 3
 This week, I began conducting some research to get an idea of what hospitals websites look like, what they have on their pages, and what services they provide to their clients (users), and I decided to take some elements that my teammate and I liked from them,then I began sketching out how the website should appear,our hospital logo and we have attempted to conclude the ideas formed in brainstorming sessions, so that we are able to give a final verdict on the name of our Hospital
+# Week 4 
+This week me Alexia and Tedi still continued working together figuring out the look of the front page
+# Week 5 
+This week me and the frontend team members worked on creating the DFD level 0,1 and 2 of our product
+# Week 6
+Midterms
+# Week 7 
+This week me and the frontend team members continued working on coding the front-end of the project
+# Week 8
+This week we created the first few pages of the project such as login welcoming page for patients,doctors welcoming page,signup page
+# Week 9
+This week me and the frontend team members concentrated on the creation of other landing pages and as well as page interactions
+# Week 10
+Since this is our final week,everyone discussed on the last touches to give to our project and any mistake made on it
