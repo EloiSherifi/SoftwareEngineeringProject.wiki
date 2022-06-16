@@ -23,7 +23,7 @@ I was assigned to test the database.
 My teammates assigned me to test several cases of an ERD diagram this week. I reviewed the projects and formats they supplied me. After consulting with my team, I made some small changes to the ERD diagram.
 
 ### Week 4
-This week me Christian and Alekia continued to collaborate on the main page design.
+This week me Christian and Aleksia continued to collaborate on the main page design.
 
 ### Week 5 
 This week, members of my frontend team and I focused on developing DFD levels 0, 1, and 2 before testing it for our product.
