@@ -21,3 +21,30 @@ I was assigned to test the database.
 
 ### WEEK 3
 My teammates assigned me to test several cases of an ERD diagram this week. I reviewed the projects and formats they supplied me. After consulting with my team, I made some small changes to the ERD diagram.
+
+### Week 4
+This week me Christian and Alekia continued to collaborate on the main page design.
+
+### Week 5 
+This week, members of my frontend team and I focused on developing DFD levels 0, 1, and 2 before testing it for our product.
+
+### Week 6
+Midterms
+
+### Week 7 
+This week, the frontend team and I continued to work on the project's front-end development.
+
+### Week 8
+This week, we finished the project's initial several pages, including a patient login page, a doctor's welcome page, and a signup page and the testing was fine except a few minor errors but they were corrected immediately.
+
+### Week 9
+This week, the frontend team and I focused on creating additional landing pages as well as page interactions on how they reacted when you hovered the mouse on desktop mode.
+
+### Week 10
+Since this is our final week, everyone talked about the finishing touches they wanted to put on our project and any mistakes they might have made.
+
+
+
+
+
+
